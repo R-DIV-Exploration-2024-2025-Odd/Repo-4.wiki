@@ -6,5 +6,4 @@ Pertinent information about automatic basketball project aims to automate the pr
 3). Data processing and analysis: The Arduino can be programmed to calculate statistics like shot percentage, time of possession, and player performance metrics.
 4). Display and Output: LCD display can be used to display real-time statistics and game information.
 
-* Possible project ideas:
-1). Short detection systems 
+ 
