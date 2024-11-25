@@ -150,7 +150,8 @@ TEAM4 | Functions from User Perspective | Functions from Designer perspective
 </body>
 
 </html>
-# 4.2 Fumction Tree
+
+# 4.2 Function Tree
 
 ![image](https://github.com/user-attachments/assets/5d8d6edb-0820-46f2-8d57-112ae581dd2a)
 # 4.3 Morphological chart
