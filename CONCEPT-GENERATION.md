@@ -1563,6 +1563,17 @@ td
 .et5
 	{mso-generic-font-family:auto;
 	mso-font-charset:0;
+	border-top:1.0pt solid #000000;
+	border-right:1.0pt solid #000000;
+	border-bottom:1.0pt solid #000000;
+	border-left:1.0pt solid #CCCCCC;
+	background:#B6D7A8;
+	mso-pattern:auto none;
+	vertical-align:bottom;
+	white-space:normal;}
+.et6
+	{mso-generic-font-family:auto;
+	mso-font-charset:0;
 	border-top:1.0pt solid #CCCCCC;
 	border-right:1.0pt solid #000000;
 	border-bottom:1.0pt solid #000000;
@@ -1570,18 +1581,6 @@ td
 	background:#D9D2E9;
 	mso-pattern:auto none;
 	text-align:center;
-	vertical-align:bottom;
-	white-space:normal;}
-.et6
-	{font-weight:700;
-	mso-generic-font-family:auto;
-	mso-font-charset:0;
-	border-top:1.0pt solid #CCCCCC;
-	border-right:1.0pt solid #000000;
-	border-bottom:1.0pt solid #000000;
-	border-left:1.0pt solid #CCCCCC;
-	background:#D9D2E9;
-	mso-pattern:auto none;
 	vertical-align:bottom;
 	white-space:normal;}
 .et7
@@ -1592,11 +1591,38 @@ td
 	border-right:1.0pt solid #000000;
 	border-bottom:1.0pt solid #000000;
 	border-left:1.0pt solid #CCCCCC;
-	background:#B6D7A8;
+	background:#D9D2E9;
 	mso-pattern:auto none;
 	vertical-align:bottom;
 	white-space:normal;}
 .et8
+	{font-weight:700;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid #000000;
+	border-bottom:1.0pt solid #000000;
+	border-left:1.0pt solid #CCCCCC;
+	background:#B6D7A8;
+	mso-pattern:auto none;
+	vertical-align:bottom;
+	white-space:normal;}
+.et9
+	{font-weight:700;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	border:1.0pt solid #CCCCCC;
+	background:#B6D7A8;
+	mso-pattern:auto none;
+	vertical-align:bottom;
+	white-space:normal;}
+.et10
+	{mso-generic-font-family:auto;
+	mso-font-charset:0;
+	border:1.0pt solid #CCCCCC;
+	vertical-align:bottom;
+	white-space:normal;}
+.et11
 	{mso-generic-font-family:auto;
 	mso-font-charset:0;
 	border-top:1.0pt solid #CCCCCC;
@@ -1608,7 +1634,7 @@ td
 	text-align:center;
 	vertical-align:bottom;
 	white-space:normal;}
-.et9
+.et12
 	{mso-generic-font-family:auto;
 	mso-font-charset:0;
 	border-top:1.0pt solid #CCCCCC;
@@ -1616,37 +1642,6 @@ td
 	border-bottom:1.0pt solid #000000;
 	border-left:1.0pt solid #CCCCCC;
 	background:#D9EAD3;
-	mso-pattern:auto none;
-	vertical-align:bottom;
-	white-space:normal;}
-.et10
-	{mso-generic-font-family:auto;
-	mso-font-charset:0;
-	border-top:1.0pt solid #CCCCCC;
-	border-right:1.0pt solid #000000;
-	border-bottom:1.0pt solid #000000;
-	border-left:1.0pt solid #CCCCCC;
-	background:#D9D2E9;
-	mso-pattern:auto none;
-	vertical-align:bottom;
-	white-space:normal;}
-.et11
-	{mso-generic-font-family:auto;
-	mso-font-charset:0;
-	border-top:1.0pt solid #000000;
-	border-right:1.0pt solid #000000;
-	border-bottom:1.0pt solid #000000;
-	border-left:1.0pt solid #CCCCCC;
-	background:#B6D7A8;
-	mso-pattern:auto none;
-	vertical-align:bottom;
-	white-space:normal;}
-.et12
-	{font-weight:700;
-	mso-generic-font-family:auto;
-	mso-font-charset:0;
-	border:1.0pt solid #CCCCCC;
-	background:#B6D7A8;
 	mso-pattern:auto none;
 	vertical-align:bottom;
 	white-space:normal;}
@@ -1654,13 +1649,18 @@ td
 	{mso-generic-font-family:auto;
 	mso-font-charset:0;
 	border:1.0pt solid #CCCCCC;
+	background:#D9EAD3;
+	mso-pattern:auto none;
 	vertical-align:bottom;
 	white-space:normal;}
 .et14
 	{mso-generic-font-family:auto;
 	mso-font-charset:0;
-	border:1.0pt solid #CCCCCC;
-	background:#D9EAD3;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid #000000;
+	border-bottom:1.0pt solid #000000;
+	border-left:1.0pt solid #CCCCCC;
+	background:#D9D2E9;
 	mso-pattern:auto none;
 	vertical-align:bottom;
 	white-space:normal;}
@@ -1672,13 +1672,13 @@ td
 
   |   | CONCEPT DESIGN |  
 -- | -- | -- | --
-Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5 |   |  
-1 | launching mechanisms | catapault | flywheel | pneumatic | elastic launcher | pneumatic |   |  
-1 | launching items | plastic ball | basket ball | cock | rugby | basket ball |   |  
-3 | indication | LCD | digital | mobile display | mobile display | digital |   |  
-4 | ball detector | Modulated IR sensor | passive IR sensor | pulsed ir sensor | active ir sensor | pulsed ir sensor |   |  
-5 | Movement of launching unit | wheels | servomotor | belts |   |   |   |  
-6 |   |   |   |   |   |   |   |  
+Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5 |  
+1 | launching mechanisms | catapault | flywheel | pneumatic | elastic launcher | pneumatic |  
+1 | launching items | plastic ball | basket ball | cock | rugby | basket ball |  
+3 | indication | LCD | digital | mobile display | mobile display | digital |  
+4 | ball detector | Modulated IR sensor | passive IR sensor | pulsed ir sensor | active ir sensor | pulsed ir sensor |  
+5 | Movement of launching unit | wheels | servomotor | belts |   |   |  
+6 |   |   |   |   |   |   |  
 
 
 <!--EndFragment-->
