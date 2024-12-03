@@ -679,19 +679,4 @@ td
 <body>
 <!--StartFragment-->
 
-  |   | CONCEPT DESIGN |  
--- | -- | -- | --
-Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5 |   |   |  
-1 | launching mechanisms | catapault | flywheel | pneumatic | elastic launcher | pneumatic |   |   |  
-1 | launching items | plastic ball | basket ball | cock | rugby | basket ball |   |   |  
-3 | indication | LCD | digital | mobile display | mobile display | digital |   |   |  
-4 | ball detector | Modulated IR sensor | passive IR sensor | pulsed ir sensor | active ir sensor | pulsed ir sensor |   |   |  
-5 | Movement of launching unit | wheels | servomotor | belts |   |   |   |   |  
-6 |   |   |   |   |   |   |   |   |  
-7 |   |   |   |   |   |   |   |   |  
-
-
-<!--EndFragment-->
-</body>
-
-</html>
+  
