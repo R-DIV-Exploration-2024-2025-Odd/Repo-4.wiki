@@ -1474,14 +1474,14 @@ Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 
 <meta name=Generator content="Microsoft Excel">
 <!--[if !mso]>
-<style>
+
 v\:* {behavior:url(#default#VML);}
 o\:* {behavior:url(#default#VML);}
 x\:* {behavior:url(#default#VML);}
 .shape {behavior:url(#default#VML);}
-</style>
+
 <![endif]-->
-<style>
+
 <!--.font0
 	{color:#000000;
 	font-size:10.0pt;
@@ -1664,24 +1664,5 @@ td
 	mso-pattern:auto none;
 	vertical-align:bottom;
 	white-space:normal;}
--->
-</style>
-</head>
-<body>
-<!--StartFragment-->
 
-  |   | CONCEPT DESIGN |  
--- | -- | -- | --
-Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5 |  
-1 | launching mechanisms | catapault | flywheel | pneumatic | elastic launcher | pneumatic |  
-1 | launching items | plastic ball | basket ball | cock | rugby | basket ball |  
-3 | indication | LCD | digital | mobile display | mobile display | digital |  
-4 | ball detector | Modulated IR sensor | passive IR sensor | pulsed ir sensor | active ir sensor | pulsed ir sensor |  
-5 | Movement of launching unit | wheels | servomotor | belts |   |   |  
-6 |   |   |   |   |   |   |  
-
-
-<!--EndFragment-->
-</body>
-
-</html>
+ 
