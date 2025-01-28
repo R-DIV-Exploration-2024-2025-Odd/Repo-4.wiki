@@ -1,0 +1,41 @@
+## 7.1 Motor Sizing Calculations
+
+# X axis Calculations:
+
+* Mass of the split flaps=1.18*0.47=0.5546gms.
+* Mass of the rod=1.34*87.96=117.8664gms.
+* Mass of the holder of the rod=1.18*0.054=0.0637gms.
+* Mass of the base plate=1.18*19.93=23.5174gms.
+* Mass of the side plate =1.18*19.93=23.5174gms.
+* Mass of the bush=1.18*2.95=3.4810gms.
+* Total weight=169.0005gms
+* Total Weight=169.0005*10=1690.005 N.
+* Coefficient friction between acrylic sheets=0.5
+* The net horizontal force=0.5*1690.005=845.0025 N.
+* BACK DRIVING TORQUE REQUIRED=422.50125N-m.
+* TOTAL TORQUE(INCLUDING F.O.S=1.5)=845.0025*1.5=1267.50375N-m
+* THEREFORE:-THE MOTOR SELECTED IS NEMA-17 STEPPER MOTOR WHICH PRODUCES A TORQUE OF 4.8KG-CM AND HAS CURRENT RATING OF 2.5A
+
+# Y axis Calculations:
+* Mass of the split flaps=1.18*0.47=0.5546gms.
+* Mass of the rod=1.34*87.96=117.8664gms.
+* Mass of the holder of the rod=1.18*0.054=0.0637gms.
+* Mass of the base plate=1.18*19.93=23.5174gms.
+* Mass of the side plate =1.18*19.93=23.5174gms.
+* Total weight =165.5195gms.
+* Total weight=165.5195*10=1655.195 N.
+* Coefficient friction between acrylic sheets=0.5
+* The net horizontal force=0.5*1655.195=827.5975 N.
+* BACK DRIVING TORQUE REQUIRED=413.79875N-m.
+* TOTAL TORQUE(INCLUDING F.O.S=1.5 )=827.5975*1.5 =1241.39625N-m.
+* THEREFORE:-THE MOTOR SELECTED IS NEMA-17 STEPPER MOTOR WHICH PRODUCES A TORQUE OF 4.8KG-CM AND HAS CURRENT RATING OF 2.5A
+
+# Z axis calculations:
+* TOTAL MASS TO BE LIFTED=58.08gms
+* TOTAL FORCE=569.76N
+* Torque=0.04N-m
+* THEREFORE:-THE MOTOR SELECTED IS 9GM SERRVO MOTOR WHICH CAN PRODUCE A TORQUE OF 100GMS-CM HAS AA CURRENT RATING OF 650mA
+
+ # ADAPTER CALCULATIONS:
+* POWER VALUE=2 * 5 * 1.2=12V
+* BASED ON THE POWER VALUE CALCULATIONS A 12V-2A ADAPTER IS SUITABLE TO RUN THE MOTORS.
